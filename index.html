@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pushpinder Singh — Electrician & AC Services · Mohali Tricity</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#D8EDFF;--mint:#D4F5EC;--butter:#FFF3D6;--blush:#FFE4DC;--lav:#EDE4FF;--ink:#1A1F3A;--ink2:#3D4466;--ink3:#6B72A0;--blue:#3A7BD5;--teal:#25A882;--org:#E86A2F;--pur:#7B5EA7;--wh:#FDFCFF;--card:rgba(255,253,255,0.82)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;font-weight:400;background:var(--wh);color:var(--ink);overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse 80% 50% at 0% 0%,#D8EDFFcc 0%,transparent 55%),radial-gradient(ellipse 60% 55% at 100% 0%,#EDE4FFbb 0%,transparent 55%),radial-gradient(ellipse 55% 60% at 50% 100%,#D4F5ECaa 0%,transparent 55%),radial-gradient(ellipse 50% 40% at 80% 50%,#FFE4DCbb 0%,transparent 55%),radial-gradient(ellipse 40% 45% at 15% 70%,#FFF3D6aa 0%,transparent 55%),#FDFCFF;pointer-events:none}
+nav{position:sticky;top:0;z-index:200;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(253,252,255,0.7);border-bottom:1px solid rgba(58,123,213,0.12);padding:.85rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.nbrand{display:flex;flex-direction:column;line-height:1.15}
+.nname{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--ink)}
+.ntag{font-size:.62rem;color:var(--blue);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.ncta{display:inline-flex;align-items:center;gap:.4rem;background:var(--blue);color:#fff;text-decoration:none;padding:.55rem 1.1rem;border-radius:999px;font-size:.78rem;font-weight:700;box-shadow:0 4px 16px rgba(58,123,213,.28);transition:transform .2s;white-space:nowrap}
+.ncta:hover{transform:translateY(-2px)}
+.wrap{position:relative;z-index:2;max-width:920px;margin:0 auto;padding:0 1.3rem}
+.hero{padding:3.5rem 0 2.5rem;text-align:center}
+.hbadge{display:inline-flex;align-items:center;gap:.4rem;background:var(--butter);border:1px solid #F0D88A;border-radius:999px;padding:.35rem 1rem;font-size:.7rem;font-weight:700;color:#8A6800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.4rem}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,7vw,3.6rem);font-weight:700;line-height:1.12;color:var(--ink);margin-bottom:.6rem}
+.hero h1 span{color:var(--blue);font-style:italic}
+.hdesc{font-size:1rem;color:var(--ink2);font-weight:300;line-height:1.7;max-width:500px;margin:0 auto 1.8rem}
+.hloc{font-size:.82rem;color:var(--teal);font-weight:700;letter-spacing:.05em;margin-bottom:2rem}
+.ctarow{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:2.5rem}
+.btnp{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#3A7BD5,#2A5DB5);color:#fff;text-decoration:none;padding:.85rem 1.8rem;border-radius:999px;font-size:.9rem;font-weight:700;box-shadow:0 6px 20px rgba(58,123,213,.3);transition:transform .2s}
+.btnu{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#E86A2F,#C4511F);color:#fff;text-decoration:none;padding:.85rem 1.8rem;border-radius:999px;font-size:.9rem;font-weight:700;animation:upls 2.5s infinite}
+@keyframes upls{0%,100%{box-shadow:0 6px 20px rgba(232,106,47,.3)}50%{box-shadow:0 6px 28px rgba(232,106,47,.55)}}
+.statsrow{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:1rem}
+.schip{background:var(--card);backdrop-filter:blur(10px);border:1px solid rgba(58,123,213,.12);border-radius:1rem;padding:.9rem 1.3rem;text-align:center;min-width:100px}
+.snum{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--blue);line-height:1}
+.slbl{font-size:.68rem;color:var(--ink3);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-top:.2rem}
+.psec{padding:2rem 0}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.pph{border-radius:1.4rem;border:2px dashed rgba(58,123,213,.25);background:linear-gradient(135deg,rgba(216,237,255,.6),rgba(237,228,255,.4));aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;transition:border-color .2s}
+.pph:hover{border-color:rgba(58,123,213,.5)}
+.pico{font-size:2rem;opacity:.45}
+.phint{font-size:.68rem;color:var(--ink3);text-align:center;line-height:1.4;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.7}
+.pph.feat{grid-column:span 2;aspect-ratio:16/7}
+.slabel{font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:.5rem}
+.stitle{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,4vw,2rem);font-weight:700;color:var(--ink);margin-bottom:1.6rem;line-height:1.2}
+.stitle em{font-style:italic;color:var(--org)}
+section{padding:2.8rem 0}
+.divl{width:50px;height:3px;background:linear-gradient(90deg,var(--blue),var(--teal));border-radius:999px;margin-bottom:1.4rem}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.scard{background:var(--card);backdrop-filter:blur(12px);border:1px solid rgba(58,123,213,.1);border-radius:1.4rem;padding:1.6rem 1.4rem;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.scard::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;border-radius:1.4rem 1.4rem 0 0}
+.sc-b::before{background:linear-gradient(90deg,#3A7BD5,#76B0F5)}
+.sc-t::before{background:linear-gradient(90deg,#25A882,#70D4B8)}
+.sc-o::before{background:linear-gradient(90deg,#E86A2F,#F5AA78)}
+.sc-p::before{background:linear-gradient(90deg,#7B5EA7,#B89FD8)}
+.sc-m::before{background:linear-gradient(90deg,#2AAA78,#6FD4A8)}
+.sc-r::before{background:linear-gradient(90deg,#D53A3A,#F57676)}
+.scard:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(58,123,213,.14)}
+.sico{font-size:2rem;margin-bottom:.9rem;display:block}
+.sname{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:.45rem}
+.sdesc{font-size:.78rem;color:var(--ink2);line-height:1.6;font-weight:300}
+.ccov{background:var(--card);backdrop-filter:blur(14px);border:1px solid rgba(37,168,130,.15);border-radius:1.6rem;padding:2rem 1.8rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.5rem;align-items:center}
+.citem{text-align:center;padding:1.2rem .8rem;border-radius:1.2rem;transition:background .2s}
+.citem:hover{background:rgba(37,168,130,.07)}
+.cflag{font-size:2.2rem;margin-bottom:.5rem}
+.cname{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:.2rem}
+.cnote{font-size:.72rem;color:var(--teal);font-weight:700;letter-spacing:.05em}
+.ucard{background:linear-gradient(135deg,#FFF3D6,#FFE4DC);border:1.5px solid #F5C08A;border-radius:1.6rem;padding:2rem 1.8rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem;margin:2rem 0}
+.utitle{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--ink);margin-bottom:.4rem}
+.utitle span{color:var(--org);font-style:italic}
+.udesc{font-size:.82rem;color:var(--ink2);line-height:1.6;max-width:360px}
+.uacts{display:flex;flex-direction:column;gap:.6rem}
+.bcall{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;border-radius:999px;font-size:.85rem;font-weight:700;text-decoration:none;transition:transform .2s;white-space:nowrap}
+.bc-o{background:linear-gradient(135deg,#E86A2F,#C4511F);color:#fff;box-shadow:0 4px 16px rgba(232,106,47,.3)}
+.bc-w{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;box-shadow:0 4px 16px rgba(37,211,102,.3)}
+.bcall:hover{transform:translateY(-2px)}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem}
+.wcard{background:var(--card);backdrop-filter:blur(10px);border:1px solid rgba(58,123,213,.1);border-radius:1.2rem;padding:1.4rem 1.3rem;transition:transform .2s}
+.wcard:hover{transform:translateY(-3px)}
+.wico{font-size:1.8rem;margin-bottom:.6rem}
+.wtit{font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:.3rem}
+.wdsc{font-size:.75rem;color:var(--ink2);line-height:1.55;font-weight:300}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.rcard{background:var(--card);backdrop-filter:blur(12px);border:1px solid rgba(58,123,213,.1);border-radius:1.3rem;padding:1.5rem 1.4rem}
+.stars{font-size:.9rem;margin-bottom:.6rem;letter-spacing:.05em}
+.rtxt{font-size:.82rem;color:var(--ink2);line-height:1.65;font-style:italic;font-weight:300;margin-bottom:.9rem}
+.rname{font-weight:700;font-size:.8rem;color:var(--ink)}
+.rloc{font-size:.7rem;color:var(--ink3)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.ccard{background:var(--card);backdrop-filter:blur(12px);border:1px solid rgba(58,123,213,.1);border-radius:1.3rem;padding:1.5rem 1.4rem;display:flex;align-items:center;gap:1rem;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.ccard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(58,123,213,.12)}
+.ciw{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.ci-b{background:var(--sky)}.ci-g{background:var(--mint)}.ci-o{background:var(--blush)}
+.clbl{font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:.2rem}
+.cval{font-weight:700;font-size:.95rem;color:var(--ink)}
+footer{position:relative;z-index:2;text-align:center;padding:2.5rem 1.5rem 1.8rem;border-top:1px solid rgba(58,123,213,.1);margin-top:2rem}
+.fname{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.fname span{color:var(--blue);font-style:italic}
+.fsub{font-size:.75rem;color:var(--ink3);margin-bottom:1rem}
+.fareas{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:1.2rem}
+.atag{background:var(--sky);color:var(--blue);font-size:.68rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;letter-spacing:.06em}
+.fcopy{font-size:.65rem;color:var(--ink3);opacity:.5;font-family:'Space Mono',monospace}
+.floatc{position:fixed;bottom:1.5rem;right:1.5rem;z-index:300;background:linear-gradient(135deg,#E86A2F,#C4511F);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;box-shadow:0 6px 24px rgba(232,106,47,.4);text-decoration:none;animation:upls 3s 1.5s infinite}
+@media(max-width:500px){.hero h1{font-size:1.9rem}.btnp,.btnu{padding:.75rem 1.3rem;font-size:.82rem}.pgrid{grid-template-columns:1fr}.pph.feat{grid-column:span 1}.ucard{text-align:center;justify-content:center}.uacts{align-items:center}}
+</style>
+</head>
+<body>
+<a href="tel:+91XXXXXXXXXX" class="floatc" title="Call Now">📞</a>
+<nav>
+  <div class="nbrand"><span class="nname">Pushpinder Singh</span><span class="ntag">⚡ Electrician &amp; AC Expert · Mohali</span></div>
+  <a href="tel:+91XXXXXXXXXX" class="ncta">📞 Call Now</a>
+</nav>
+<div class="wrap">
+  <section class="hero">
+    <div class="hbadge">⚡ 6 Years Experience · Team of 9</div>
+    <h1>Your Tricity<br><span>Electrician &amp; AC</span><br>Expert</h1>
+    <p class="hdesc">New wiring, AC installation, repairs, rentals &amp; urgent midnight calls — Pushpinder Singh and his 8-member team ready 24/7 across the entire Tricity.</p>
+    <p class="hloc">📍 Mohali · Chandigarh · Panchkula</p>
+    <div class="ctarow">
+      <a href="tel:+91XXXXXXXXXX" class="btnp">📞 Call for Service</a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="btnu">🚨 Urgent / Midnight Call</a>
+    </div>
+    <div class="statsrow">
+      <div class="schip"><div class="snum">6+</div><div class="slbl">Years Active</div></div>
+      <div class="schip"><div class="snum">9</div><div class="slbl">Team Members</div></div>
+      <div class="schip"><div class="snum">3</div><div class="slbl">Cities Covered</div></div>
+      <div class="schip"><div class="snum">24/7</div><div class="slbl">Availability</div></div>
+    </div>
+  </section>
+
+  <section class="psec">
+    <p class="slabel">Our Work</p>
+    <div class="divl"></div>
+    <div class="pgrid">
+      <div class="pph feat"><div class="pico">📸</div><p class="phint">Add your team / work photo here<br>Replace with your own image</p></div>
+      <div class="pph"><div class="pico">🔧</div><p class="phint">AC Installation<br>Work Photo</p></div>
+      <div class="pph"><div class="pico">⚡</div><p class="phint">Electrical Wiring<br>Work Photo</p></div>
+      <div class="pph"><div class="pico">❄️</div><p class="phint">AC Service<br>Work Photo</p></div>
+      <div class="pph"><div class="pico">👷</div><p class="phint">Team at Work<br>Photo</p></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <p class="slabel">What We Do</p>
+    <h2 class="stitle">Our <em>Services</em></h2>
+    <div class="divl"></div>
+    <div class="sgrid">
+      <div class="scard sc-b"><span class="sico">❄️</span><p class="sname">AC Installation</p><p class="sdesc">Full end-to-end split &amp; window AC installation. Wall brackets, copper piping, drain lines — done right the first time.</p></div>
+      <div class="scard sc-t"><span class="sico">🔧</span><p class="sname">AC Repair</p><p class="sdesc">Diagnose and fix any AC fault — compressor, PCB, gas leaks, cooling issues, noisy units. All brands serviced.</p></div>
+      <div class="scard sc-o"><span class="sico">🧹</span><p class="sname">AC Servicing</p><p class="sdesc">Deep cleaning, filter wash, coil service, gas top-up, and full health check. Keeps your AC cool and efficient.</p></div>
+      <div class="scard sc-p"><span class="sico">🚚</span><p class="sname">AC Moving / Shifting</p><p class="sdesc">Safe uninstallation, transport-ready packing, and professional reinstallation at your new address.</p></div>
+      <div class="scard sc-m"><span class="sico">🏷️</span><p class="sname">AC on Rent</p><p class="sdesc">Short-term or long-term AC rental with installation included. Perfect for tenants, offices &amp; events.</p></div>
+      <div class="scard sc-b"><span class="sico">🏠</span><p class="sname">New House Wiring</p><p class="sdesc">Complete electrical wiring for new constructions. Load planning, MCB panels, earthing &amp; full safety checks.</p></div>
+      <div class="scard sc-t"><span class="sico">🔌</span><p class="sname">Rewiring / Old House</p><p class="sdesc">Upgrade old or faulty wiring. Replace damaged cables, switches, sockets &amp; distribution boards safely.</p></div>
+      <div class="scard sc-o"><span class="sico">💡</span><p class="sname">Electrical Repairs</p><p class="sdesc">Fans, lights, switchboards, MCBs, geysers, inverters — all electrical appliance repair &amp; fitting.</p></div>
+      <div class="scard sc-r"><span class="sico">🚨</span><p class="sname">Urgent / Midnight Calls</p><p class="sdesc">Power failure at midnight? Electrical fault? We respond fast — 24/7, any day, any time across Tricity.</p></div>
+      <div class="scard sc-p"><span class="sico">🏗️</span><p class="sname">Full Contracts</p><p class="sdesc">End-to-end electrical contracts for new builds, housing societies, commercial offices and industrial sites.</p></div>
+    </div>
+  </section>
+
+  <div class="ucard">
+    <div><p class="utitle">Emergency? <span>We Come Now.</span></p><p class="udesc">Midnight power failure, AC breakdown in peak summer, urgent wiring fault — on call 24 hours a day, 7 days a week.</p></div>
+    <div class="uacts">
+      <a href="tel:+91XXXXXXXXXX" class="bcall bc-o">📞 Call Immediately</a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="bcall bc-w">💬 WhatsApp Us</a>
+    </div>
+  </div>
+
+  <section id="coverage">
+    <p class="slabel">Where We Serve</p>
+    <h2 class="stitle">Tricity <em>Coverage</em></h2>
+    <div class="divl"></div>
+    <div class="ccov">
+      <div class="citem"><div class="cflag">🏙️</div><p class="cname">Mohali</p><p class="cnote">Home Base · All Sectors</p></div>
+      <div class="citem"><div class="cflag">🌆</div><p class="cname">Chandigarh</p><p class="cnote">All Sectors Covered</p></div>
+      <div class="citem"><div class="cflag">🏘️</div><p class="cname">Panchkula</p><p class="cnote">Sectors 1–30 &amp; Beyond</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <p class="slabel">Why Choose Us</p>
+    <h2 class="stitle">Trusted by <em>Thousands</em></h2>
+    <div class="divl"></div>
+    <div class="wgrid">
+      <div class="wcard"><div class="wico">⏱️</div><p class="wtit">Fast Response</p><p class="wdsc">We reach you quickly — most jobs start within the hour. Midnight calls get the same priority.</p></div>
+      <div class="wcard"><div class="wico">👷</div><p class="wtit">Trained 9-Member Team</p><p class="wdsc">Pushpinder leads a skilled crew of 8 — big jobs, parallel sites and urgent calls all handled smoothly.</p></div>
+      <div class="wcard"><div class="wico">🔒</div><p class="wtit">Safe &amp; Reliable Work</p><p class="wdsc">6 years of safe electrical practice. Every job done to safety standards with proper materials.</p></div>
+      <div class="wcard"><div class="wico">💰</div><p class="wtit">Fair Pricing</p><p class="wdsc">Transparent quotes before work begins. No hidden charges, no surprises on your bill.</p></div>
+      <div class="wcard"><div class="wico">🏆</div><p class="wtit">All Brands, All Work</p><p class="wdsc">From Daikin to Voltas, new builds to old rewiring — we handle every brand and every scale.</p></div>
+      <div class="wcard"><div class="wico">🌡️</div><p class="wtit">AC Specialists</p><p class="wdsc">Install, repair, service, move, or rent — your one-stop AC team across the Tricity.</p></div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <p class="slabel">Customer Reviews</p>
+    <h2 class="stitle">What People <em>Say</em></h2>
+    <div class="divl"></div>
+    <div class="rgrid">
+      <div class="rcard"><div class="stars">⭐⭐⭐⭐⭐</div><p class="rtxt">"Called at 11pm for a power failure. Pushpinder's team arrived within 45 minutes and fixed everything. Exceptional service!"</p><p class="rname">Rajiv Sharma</p><p class="rloc">Sector 70, Mohali</p></div>
+      <div class="rcard"><div class="stars">⭐⭐⭐⭐⭐</div><p class="rtxt">"Got 2 ACs installed perfectly. Clean work, no mess left behind. Very professional team — highly recommended!"</p><p class="rname">Sunita Puri</p><p class="rloc">Sector 15, Chandigarh</p></div>
+      <div class="rcard"><div class="stars">⭐⭐⭐⭐⭐</div><p class="rtxt">"Complete wiring done for my new house in Panchkula. Pushpinder supervised everything personally. Great quality, fair price."</p><p class="rname">Amit Verma</p><p class="rloc">Sector 11, Panchkula</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="slabel">Get In Touch</p>
+    <h2 class="stitle"><em>Contact</em> Us</h2>
+    <div class="divl"></div>
+    <div class="cgrid">
+      <a href="tel:+91XXXXXXXXXX" class="ccard"><div class="ciw ci-b">📞</div><div><p class="clbl">Call Us</p><p class="cval">+91 XXXX XXX XXX</p></div></a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="ccard"><div class="ciw ci-g">💬</div><div><p class="clbl">WhatsApp</p><p class="cval">Chat With Us Now</p></div></a>
+      <div class="ccard"><div class="ciw ci-o">📍</div><div><p class="clbl">Based In</p><p class="cval">Mohali, Punjab</p></div></div>
+      <div class="ccard"><div class="ciw ci-b">🕐</div><div><p class="clbl">Availability</p><p class="cval">24 Hours · 7 Days</p></div></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p class="fname">Pushpinder <span>Singh</span></p>
+  <p class="fsub">Electrician &amp; AC Services · Mohali, Punjab · Serving Tricity Since 2019</p>
+  <div class="fareas">
+    <span class="atag">Mohali</span><span class="atag">Chandigarh</span><span class="atag">Panchkula</span>
+    <span class="atag">AC Installation</span><span class="atag">AC Repair</span><span class="atag">AC Rental</span>
+    <span class="atag">House Wiring</span><span class="atag">24/7 Emergency</span>
+  </div>
+  <p class="fcopy">© 2026 Pushpinder Singh · All Rights Reserved · Mohali Tricity</p>
+</footer>
+</body>
+</html>
